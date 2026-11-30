@@ -1,0 +1,11 @@
+Feature set,Model,Features,accuracy,precision,recall,f1,roc_auc,recall_std
+Baseline (16 features),Logistic Regression,16,0.873,0.911,0.906,0.908,0.952,0.043
+Baseline (16 features),Random Forest,16,0.93,0.949,0.951,0.949,0.977,0.04
++ Symptom count,Logistic Regression,17,0.872,0.912,0.905,0.907,0.951,0.041
++ Symptom count,Random Forest,17,0.924,0.943,0.949,0.945,0.978,0.04
++ Polyuria x Polydipsia,Logistic Regression,17,0.871,0.911,0.905,0.906,0.951,0.044
++ Polyuria x Polydipsia,Random Forest,17,0.925,0.95,0.943,0.945,0.975,0.047
+Age bands instead of Age,Logistic Regression,20,0.864,0.904,0.901,0.901,0.949,0.046
+Age bands instead of Age,Random Forest,20,0.918,0.944,0.938,0.94,0.972,0.041
+Drop 5 weak features,Logistic Regression,11,0.879,0.915,0.911,0.912,0.949,0.047
+Drop 5 weak features,Random Forest,11,0.887,0.911,0.929,0.919,0.957,0.052
