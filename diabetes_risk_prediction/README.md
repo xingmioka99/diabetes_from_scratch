@@ -45,6 +45,21 @@ Or run directly from the notebooks folder:
 python notebooks/app.py
 ```
 
+## Public share link (temporary hosting)
+
+From the project folder, run:
+```bash
+python deploy_share.py
+```
+
+Gradio prints a public URL like `https://xxxx.gradio.live` — share that link with other devices. Notes:
+
+- The terminal/process must stay running, and the machine must stay awake and online.
+- The link expires after up to 1 week and a restart generates a **new random URL**.
+- After changing internet connection, open the old link: if it fails, stop the process (`Ctrl+C`) and run `python deploy_share.py` again, then share the new URL.
+- If port 7861 is busy, the script automatically uses the next free port and prints which one. You can also pick one explicitly with `PORT=7862 python deploy_share.py` (on Windows PowerShell: `$env:PORT=7862; python deploy_share.py`). If a previous run was closed without `Ctrl+C`, stop the stale Python process first — otherwise it keeps holding the port.
+- To force a consistent color scheme, append `?__theme=light` or `?__theme=dark` to the URL.
+
 ##  Attribute Information
 
 | Attribute | Description |
