@@ -2,6 +2,4 @@
 *.pkl
 *.txt
 *.joblib
-!requirements.txt
-__pycache__/
-.gradio/
+!diabetes_risk_prediction/requirements.txt
