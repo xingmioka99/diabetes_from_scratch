@@ -12,4 +12,4 @@ spec.loader.exec_module(diabetes_gradio_app)
 
 if __name__ == '__main__':
     print("Launching Gradio Diabetes Risk Prediction App...")
-    diabetes_gradio_app.demo.launch(inbrowser=True)
+    diabetes_gradio_app.launch_app(inbrowser=True)
