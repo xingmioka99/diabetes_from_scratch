@@ -12,6 +12,6 @@ if __name__ == '__main__':
     # Launch Gradio interface from notebooks/app.py
     notebooks_dir = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'notebooks')
     sys.path.append(notebooks_dir)
-    from app import demo
+    from app import launch_app
     print("Starting Diabetes Prediction Gradio Web App...")
-    demo.launch(inbrowser=True)
+    launch_app(inbrowser=True)

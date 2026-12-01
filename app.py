@@ -12,10 +12,4 @@ spec.loader.exec_module(diabetes_gradio_app)
 
 if __name__ == '__main__':
     print("Launching Gradio Diabetes Risk Prediction App...")
-    port = os.environ.get("PORT")
-    if port:
-        # Running on a hosting service (e.g. Render): listen on the port it gives us
-        diabetes_gradio_app.demo.launch(server_name="0.0.0.0", server_port=int(port))
-    else:
-        # Running locally: open the app in the browser at http://localhost:7860
-        diabetes_gradio_app.demo.launch(inbrowser=True)
+    diabetes_gradio_app.launch_app(inbrowser=True)
