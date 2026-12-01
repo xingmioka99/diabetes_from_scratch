@@ -2,3 +2,4 @@
 *.pkl
 *.txt
 *.joblib
+!diabetes_risk_prediction/requirements.txt
